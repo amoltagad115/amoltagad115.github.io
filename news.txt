@@ -1,0 +1,9 @@
+# HOW TO ADD NEWS
+# Write one news item per line, with the newest at the top.
+# Format:  date | news | link (optional) | photo file name (optional)
+# Example: 15 Jan 2027 | Gave a talk at XYZ College, Pune. | https://example.com | talk.jpg
+# Lines that start with # are not shown on the website.
+
+2026 | Invited talk, "Sorting and Counting Peptide Aggregates", at ICAMET 2026, RNS Institute of Technology, Bengaluru.
+June 2026 | Joined MIT ADT University, Pune, as Assistant Professor.
+April 2026 | New paper on UiO-66 nanoparticles and ice growth, published in ACS Applied Materials & Interfaces. | https://doi.org/10.1021/acsami.6c01604
